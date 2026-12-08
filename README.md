@@ -45,19 +45,16 @@ and continuous integration practices.
 
 ## 🛠️ Technology Stack
 
+
+## 🛠️ Technology Stack
+
 | Layer | Technologies |
 |-------|-------------|
-| Backend | C#, .NET 8, ASP.NET Core Web API |
-| Frontend | React 18, TypeScript, Vite |
-| Database | PostgreSQL |
-| ORM | Entity Framework Core |
-| Authentication | JWT Bearer Authentication, BCrypt |
-| Styling | Tailwind CSS |
-| State & API Management | React Query |
-| API Documentation | Swagger / OpenAPI |
-| Containerization | Docker, Docker Compose |
-| Continuous Integration | GitHub Actions |
-| Version Control | Git, GitHub |
+| Backend | C#, ASP.NET Core (.NET 8) |
+| Frontend | React, TypeScript |
+| Database | PostgreSQL, Entity Framework Core |
+| Authentication | JWT |
+| DevOps | Docker, GitHub Actions |
 
 ---
 
